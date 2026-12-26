@@ -1,0 +1,14 @@
+# Simulation / build artifacts
+sim/*.vvp
+sim/*.vcd
+obj_dir/
+__pycache__/
+*.pyc
+*.log
+
+# Rebuilt software outputs (keep the prebuilt sw/program.hex)
+sw/*.o
+sw/*.elf
+sw/*.bin
+sw/*.dump
+sw/*.map
